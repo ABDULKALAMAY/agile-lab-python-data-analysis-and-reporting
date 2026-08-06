@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 product_id,product_name,category,opening_stock,units_sold,units_returned,supplier_lead_time,unit_cost,selling_price,current_stock,profit,inventory_turnover_ratio,next_month_demand,requires_reorder
 P003,Shampoo,Personal Care,60,45,3,8,4.0,6.5,18,105.0,1.15,43.0,False
 P001,Milk,Dairy,120,90,5,7,2.5,3.5,35,85.0,1.16,85.0,False
 P004,Soap,Personal Care,100,95,4,4,1.5,2.2,9,63.7,1.74,91.0,True
 P005,Orange Juice,Beverages,50,40,1,6,3.0,4.5,11,58.5,1.31,37.67,False
+=======
+product_id,product_name,category,opening_stock,units_sold,units_returned,supplier_lead_time,unit_cost,selling_price,current_stock,profit,inventory_turnover_ratio,next_month_demand,requires_reorder
+P003,Shampoo,Personal Care,60,45,3,8,4.0,6.5,18,105.0,1.15,43.0,False
+P001,Milk,Dairy,120,90,5,7,2.5,3.5,35,85.0,1.16,85.0,False
+P004,Soap,Personal Care,100,95,4,4,1.5,2.2,9,63.7,1.74,91.0,True
+P005,Orange Juice,Beverages,50,40,1,6,3.0,4.5,11,58.5,1.31,37.67,False
+>>>>>>> 32e73691afe475f001887a63b61777c57cdfbd0a
 P002,Bread,Bakery,80,70,2,5,1.2,2.0,12,54.4,1.52,67.67,False

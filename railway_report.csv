@@ -1,0 +1,7 @@
+Train Number,Route,Total Seats,Booked Seats,Waiting List,Ticket Fare,Cancellation Count,Distance,Occupancy Ratio (%),Actual Revenue,Revenue per Km,Overbooked,High Demand
+TR001,CityA - CityB,300,320,15,1200.00,12,600.00,106.67,369600.00,616.00,True,True
+TR002,CityC - CityD,250,190,5,950.00,8,450.00,76.00,172900.00,384.22,False,True
+TR003,CityE - CityF,220,105,0,780.00,3,300.00,47.73,79560.00,265.20,False,False
+TR004,CityG - CityH,180,180,22,1500.00,11,700.00,100.00,253500.00,362.14,False,True
+TR005,CityI - CityJ,320,160,0,650.00,5,520.00,50.00,100750.00,193.75,False,False
+TR006,CityA - CityB,280,275,18,1150.00,9,620.00,98.21,305900.00,493.39,False,True
