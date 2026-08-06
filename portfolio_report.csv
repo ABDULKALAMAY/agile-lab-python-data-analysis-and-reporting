@@ -1,0 +1,6 @@
+investor_id,symbol,quantity,buy_price,current_price,sector,dividend_received,investment_value,current_value,total_return,pct_return
+INV001,AAPL,50,120.0,175.0,Technology,30.0,6000.0,8750.0,2780.0,46.33
+INV001,MSFT,20,200.0,330.0,Technology,20.0,4000.0,6600.0,2620.0,65.5
+INV002,XOM,100,60.0,90.0,Energy,80.0,6000.0,9000.0,3080.0,51.33
+INV002,BP,150,25.0,26.0,Energy,10.0,3750.0,3900.0,160.0,4.27
+INV003,JNJ,40,150.0,145.0,Healthcare,25.0,6000.0,5800.0,-175.0,-2.92

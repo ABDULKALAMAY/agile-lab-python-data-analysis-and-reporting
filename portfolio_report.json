@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "total_investment_value": 25750.0,
+    "total_current_value": 34050.0,
+    "total_dividends": 165.0,
+    "total_return": 8465.0,
+    "percentage_return": 32.87
+  },
+  "best_stock": {
+    "investor_id": "INV001",
+    "symbol": "MSFT",
+    "pct_return": 65.5
+  },
+  "worst_stock": {
+    "investor_id": "INV003",
+    "symbol": "JNJ",
+    "pct_return": -2.92
+  },
+  "sector_exposure": {
+    "Technology": 45.08,
+    "Energy": 37.89,
+    "Healthcare": 17.03
+  },
+  "investor_rankings": [
+    {
+      "investor_id": "INV001",
+      "pct_return": 54.0
+    },
+    {
+      "investor_id": "INV002",
+      "pct_return": 33.23
+    },
+    {
+      "investor_id": "INV003",
+      "pct_return": -2.92
+    }
+  ],
+  "holdings": [
+    {
+      "investor_id": "INV001",
+      "symbol": "AAPL",
+      "quantity": 50,
+      "buy_price": 120.0,
+      "current_price": 175.0,
+      "sector": "Technology",
+      "dividend_received": 30.0,
+      "investment_value": 6000.0,
+      "current_value": 8750.0,
+      "total_return": 2780.0,
+      "pct_return": 46.33
+    },
+    {
+      "investor_id": "INV001",
+      "symbol": "MSFT",
+      "quantity": 20,
+      "buy_price": 200.0,
+      "current_price": 330.0,
+      "sector": "Technology",
+      "dividend_received": 20.0,
+      "investment_value": 4000.0,
+      "current_value": 6600.0,
+      "total_return": 2620.0,
+      "pct_return": 65.5
+    },
+    {
+      "investor_id": "INV002",
+      "symbol": "XOM",
+      "quantity": 100,
+      "buy_price": 60.0,
+      "current_price": 90.0,
+      "sector": "Energy",
+      "dividend_received": 80.0,
+      "investment_value": 6000.0,
+      "current_value": 9000.0,
+      "total_return": 3080.0,
+      "pct_return": 51.33
+    },
+    {
+      "investor_id": "INV002",
+      "symbol": "BP",
+      "quantity": 150,
+      "buy_price": 25.0,
+      "current_price": 26.0,
+      "sector": "Energy",
+      "dividend_received": 10.0,
+      "investment_value": 3750.0,
+      "current_value": 3900.0,
+      "total_return": 160.0,
+      "pct_return": 4.27
+    },
+    {
+      "investor_id": "INV003",
+      "symbol": "JNJ",
+      "quantity": 40,
+      "buy_price": 150.0,
+      "current_price": 145.0,
+      "sector": "Healthcare",
+      "dividend_received": 25.0,
+      "investment_value": 6000.0,
+      "current_value": 5800.0,
+      "total_return": -175.0,
+      "pct_return": -2.92
+    }
+  ]
+}
